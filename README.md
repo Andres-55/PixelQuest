@@ -33,9 +33,9 @@ The following components are required to build Pixel Quest:
 
 ### Wiring Diagram
 
-![Pixel Quest Wiring Diagrams](docs/wiring/wiringDiagram.png)
+![Pixel Quest Wiring Diagrams](docs/wiringDiagrams/wiringDiagram.png)
 
-![Pixel Quest Wiring Diagrams](docs/wiring/wiringPicture.png)
+![Pixel Quest Wiring Diagrams](docs/wiringDiagrams/wiringPic.png)
 
 Notes:
 - The potentiometer is only used for the LCD's screen contrast
