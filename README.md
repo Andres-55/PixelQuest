@@ -52,28 +52,60 @@ Notes:
 
 ## Setup and Installation
 
-1. Install Visual Studio Code
-2. Install the PlatformIO IDE extension from the VS Code Extensions marketplace
-3. Make a new project in PlatformIO
-4. Copy the files from my include folder to your project's include folder
-5. Do the same for the src folder
-6. Connect the Arduino Uno R3 to your computer.
-7. Build and upload the project using PlatformIO.
+1. Install Visual Studio Code and the PlatformIO extension
+2. Create a new PlatformIO project for the arduin Uno
+3. Copy the include and src files into the corresponding folders in your project
+4. Connect the Arduino Uno R3 to your computer.
+5. Build and upload the project using PlatformIO.
 
 No additional Arduino libraries or frameworks need to be installed beyond the dependencies specified in the project configuration.
 
 ### Task Diagrams
 
-<!-- Insert task diagrams here -->
 ![Pixel Quest Wiring Diagrams](docs/taskDiagrams/taskDiagram.png)
+- demonstrates how each task interacts with each other and what variables are shared
+
 
 ![Pixel Quest Wiring Diagrams](docs/taskDiagrams/Rythm.png)
+### Rhythm
+- generates the sequence of arrows used in the game
+- waits for the game to start
+- tells the LCD what to show and compares the player's input with the timing window
+- computes the player's score
+
 
 ![Pixel Quest Wiring Diagrams](docs/taskDiagrams/LCD.png)
+### LCD
+- shows in-game text
+- displays the arrow game
+- gives info about the game like enemy stats and actions
+
 
 ![Pixel Quest Wiring Diagrams](docs/taskDiagrams/button_Joy.png)
+### Button
+- the left button waits for input to reset the game
+- the right button waits for input to select a choice or move to the next screen
+
+
+### Joy
+- gets the input from the joystick
+- waits for the player to return to the neutral position to start reading another input
+
 
 ![Pixel Quest Wiring Diagrams](docs/taskDiagrams/color_LED_Matrix.png)
+### Color
+- computes the color and PWM for the RGB LED based on certain actions in the game
+  
+
+### LED
+- uses the color and PWM to know which pins to turn on and for how long
+  
+
+### Matrix
+- reads the health of the player and enemy to display it on the matrix
+- the top 3 rows depict the enemy's health
+- the bottom 3 rows depict the player's health
+
 
 ### Hardware Communication
 
