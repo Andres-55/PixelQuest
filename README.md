@@ -58,8 +58,6 @@ Notes:
 4. Connect the Arduino Uno R3 to your computer.
 5. Build and upload the project using PlatformIO.
 
-No additional Arduino libraries or frameworks need to be installed beyond the dependencies specified in the project configuration.
-
 ### Task Diagrams
 
 ![Pixel Quest Wiring Diagrams](docs/taskDiagrams/taskDiagram.png)
